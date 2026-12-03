@@ -6,6 +6,10 @@
 > **My Role: Frontend Engineer**  
 > Owned the end-to-end **Frontend Engineering & UI/UX Implementation** — building the responsive Next.js 16 App Router interface, Tailwind CSS v4 design system, Framer Motion animations, interactive inspection & service map components, and SEO metadata.
 
+> [!NOTE]
+> **Source Code Availability**  
+> Due to company policy, the source code for this project cannot be made publicly available. If you would like to review the code or request a walkthrough, please reach out via email at **[hello@mehedi-hasan.me](mailto:hello@mehedi-hasan.me)**.
+
 - **Target Domain:** `https://xgari.com`
 - **Role:** **Frontend Engineer** (UI/UX Implementation, Next.js App Router, Interactive Animations & Responsive Design)
 - **Architecture:** Next.js 16 Standalone Application + Multi-Stage Docker + Nginx Reverse Proxy + GitHub Actions CI/CD
