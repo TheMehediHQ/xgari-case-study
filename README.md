@@ -3,7 +3,7 @@
 > **"Buy, Sell & Service Used Cars in Bangladesh — Simple, Transparent & Secure."**
 
 - **Target Domain:** `https://xgari.com`
-- **Role:** Full-Stack / Frontend & DevOps Engineer (UI/UX Architecture, Next.js App Router, Containerization & CI/CD)
+- **Role:** Frontend Engineer (UI/UX Implementation, Next.js App Router, Interactive Animations & Responsive Design)
 - **Architecture:** Next.js 16 Standalone Application + Multi-Stage Docker + Nginx Reverse Proxy + GitHub Actions CI/CD
 
 ---
