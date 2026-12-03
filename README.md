@@ -2,8 +2,12 @@
 
 > **"Buy, Sell & Service Used Cars in Bangladesh — Simple, Transparent & Secure."**
 
+> [!IMPORTANT]
+> **My Role: Frontend Engineer**  
+> Owned the end-to-end **Frontend Engineering & UI/UX Implementation** — building the responsive Next.js 16 App Router interface, Tailwind CSS v4 design system, Framer Motion animations, interactive inspection & service map components, and SEO metadata.
+
 - **Target Domain:** `https://xgari.com`
-- **Role:** Frontend Engineer (UI/UX Implementation, Next.js App Router, Interactive Animations & Responsive Design)
+- **Role:** **Frontend Engineer** (UI/UX Implementation, Next.js App Router, Interactive Animations & Responsive Design)
 - **Architecture:** Next.js 16 Standalone Application + Multi-Stage Docker + Nginx Reverse Proxy + GitHub Actions CI/CD
 
 ---
